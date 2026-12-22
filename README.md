@@ -61,3 +61,5 @@ time, hints used, and a clockmaker rank.
 ```sh
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
+![rank](https://make.fun/badge/best-escape-room-game-20261221-1600/denbisa/clockmakers-last-hour/rank.svg) ![reward](https://make.fun/badge/best-escape-room-game-20261221-1600/denbisa/clockmakers-last-hour/reward.svg)
+
